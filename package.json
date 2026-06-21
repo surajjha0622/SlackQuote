@@ -1,0 +1,25 @@
+{
+  "name": "slackquote",
+  "version": "1.0.0",
+  "description": "A Slack quote bot which generates image of whatever you say upon getting tagged.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/surajjha0622/SlackQuote.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/surajjha0622/SlackQuote/issues"
+  },
+  "homepage": "https://github.com/surajjha0622/SlackQuote#readme",
+  "dependencies": {
+    "canvas": "^3.2.3",
+    "dotenv": "^17.4.2"
+  }
+}
