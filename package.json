@@ -1,25 +1,24 @@
 {
-  "name": "slackquote",
+  "name": "ghost",
   "version": "1.0.0",
-  "description": "A Slack quote bot which generates image of whatever you say upon getting tagged.",
-  "main": "index.js",
+  "description": "A fun multipurpose Slack bot with AI, quote generation, utilities and games.",
+  "main": "src/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/surajjha0622/SlackQuote.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/surajjha0622/SlackQuote/issues"
-  },
-  "homepage": "https://github.com/surajjha0622/SlackQuote#readme",
+  "keywords": [
+    "slack",
+    "slack-bot",
+    "bolt",
+    "hackclub",
+    "ghost",
+    "automation"
+  ],
+  "author": "GhOsT",
+  "license": "MIT",
   "dependencies": {
-    "canvas": "^3.2.3",
-    "dotenv": "^17.4.2"
+    "@slack/bolt": "^4.x.x",
+    "dotenv": "^17.x.x"
   }
 }
